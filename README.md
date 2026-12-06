@@ -1,8 +1,9 @@
-# gate
+# 登机口检查
+自动检测VPN Gate的SSTP(TCP)节点可用性，并用Cloudflare Worker实测出口IP，最后把结果发布到GitHub Pages，供edgetunnel之类的项目自行「自定义优选IP / 订阅」使用。
 
-自动检测 [VPN Gate](https://www.vpngate.net/) 的 **SSTP(TCP)** 节点可用性，并用 Cloudflare Worker 实测出口 IP，最后把结果发布到 GitHub Pages，供 edgetunnel 之类的项目当作「自定义优选 IP / 订阅」使用。
+这是一个模板仓库：你只需要 Fork、添加一个 Secret、手动运行一次，不需要修改代码。
 
-> 这是一个模板仓库：**你只需要 Fork、添加一个 Secret、手动跑一次**，不需要改代码。
+本仓库基于hezhanleiok/gate修改维护（MIT协议，原作者版权见LICENSE）。
 
 ---
 
