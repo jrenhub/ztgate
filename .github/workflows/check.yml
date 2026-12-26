@@ -72,7 +72,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
-          EDGE_HOSTS: "saas.sin.fan:443,cf.090227.xyz:443,icook.tw:443,openai.com:8443"
+          EDGE_HOSTS: "www.dbs.com.sg:443,jobsdb.com:443,prizepicks.com:443,www.leics.police.uk:8443"
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
